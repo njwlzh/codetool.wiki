@@ -1,1 +1,2 @@
-Welcome to the codetool wiki!
+java标准MVC代码生成工具，可节省你80%的开发时间。
+生成代码标准，格式正确，简洁方便。
